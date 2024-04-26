@@ -1,0 +1,1 @@
+Terima kasih sudah meluangkan waktu untuk membaca Wiki ini!
