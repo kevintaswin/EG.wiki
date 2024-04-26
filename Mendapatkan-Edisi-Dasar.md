@@ -1,6 +1,6 @@
 ### Deskripsi
 Banyak edisi yang dapat pengguna dapatkan melalui https://uupdump.net. Namun, edisi tersebut haruslah dibentuk dari edisi mendasarnya. Di antaranya sebagai berikut:
-|Edisi Dasar|Edisi Konversi|
+|Edisi Dasar|Edisi Dituju|
 |-|-|
 |Home China `CoreCountrySpecific`|
 |Home `Core`|<li>Home Single Language `CoreSingleLanguage`</li><li>S `Cloud`</li><li>SE `CloudEdition`</li><li>Starter `Starter`</li>|
