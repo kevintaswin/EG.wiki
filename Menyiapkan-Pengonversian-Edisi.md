@@ -16,14 +16,14 @@ Panduan ini (Terkhusus Berkas Sumber Rekonstruksi Edisi Dituju) mungkin saja ber
    - `C:\work\temp\` untuk pengolahan sementara DISM selama proses konversi.
 3. Buat berkas-berkas kerja sebagai berikut:
 
-   - `C:\work\1_Stage-G.xml`
-   - `C:\work\2_Install-G_Remove-Professional.xml`
-   - `C:\work\3_Apply-EN-US-as-Default-Language.xml`
+   - `C:\work\1.xml`
+   - `C:\work\2.xml`
+   - `C:\work\3.xml`
    - `C:\work\sxs\Microsoft-Windows-EnterpriseGEdition~31bf3856ad364e35~amd64~~10.0.26100.1.cat`
    - `C:\work\sxs\Microsoft-Windows-EnterpriseGEdition~31bf3856ad364e35~amd64~~10.0.26100.1.mum`
 ### Menyiapkan Berkas-Berkas Kerja
 1. Buat berkas-berkas kerja pada direktori kerja sebagai berikut:
-   - `1_Stage-G.xml` untuk mengonversi Edisi Dasar ke Edisi Dituju.
+   - `1.xml` untuk mengonversi Edisi Dasar ke Edisi Dituju.
      ```xml
      <?xml version="1.0" encoding="utf-8"?>
      <unattend xmlns="urn:schemas-microsoft-com:unattend">
@@ -35,7 +35,7 @@ Panduan ini (Terkhusus Berkas Sumber Rekonstruksi Edisi Dituju) mungkin saja ber
          </servicing>
      </unattend>
      ```
-   - `2_Install-G_Remove-Professional.xml` untuk menghapus Edisi Dasar dan menggantikan basisnya dengan Edisi Dituju.
+   - `2.xml` untuk menghapus Edisi Dasar dan menggantikan basisnya dengan Edisi Dituju.
      ```xml
      <?xml version="1.0" encoding="utf-8"?>
      <unattend xmlns="urn:schemas-microsoft-com:unattend">
@@ -50,7 +50,7 @@ Panduan ini (Terkhusus Berkas Sumber Rekonstruksi Edisi Dituju) mungkin saja ber
          </servicing>
      </unattend>
      ```
-   - `3_Apply-EN-US-as-Default-Language.xml` untuk menerapkan paket Bahasa Inggris (Amerika Serikat).
+   - `3.xml` untuk menerapkan paket Bahasa Inggris (Amerika Serikat).
 
      ```xml
      <?xml version="1.0" encoding="utf-8"?>
