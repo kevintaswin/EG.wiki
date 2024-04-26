@@ -31,10 +31,21 @@ Banyak edisi yang dapat pengguna dapatkan melalui [uupdump.net](uupdump.net). Na
    - Aktifkan centang pada `Run component cleanup (Windows converter only)`.
    - Kemudian `Create download package`.
 7. Tunggu beberapa saat hingga unduhan selesai. Kemudian dekompresi isinya.
-
 ### Pengonfigurasian ConvertConfig.ini
 <details>
-   <summary>Sesudah</summary>
+   <summary>Sebelum</summary>
+
+```ini
+3:      AddUpdates   =1
+5:      Cleanup      =1
+5:      ResetBase    =0
+16:     SkipLCUmsu   =0
+17:     SkipEdge     =0
+25:     CustomList   =0
+```
+</details>
+<details open>
+<summary>Sesudah</summary>
 
 ```ini
 3:      AddUpdates   =0
@@ -48,10 +59,22 @@ Banyak edisi yang dapat pengguna dapatkan melalui [uupdump.net](uupdump.net). Na
 
 ### Pengonfigurasian CustomAppsList.txt
 <details>
-   <summary>Sesudah</summary>
+   <summary>Sebelum</summary>
 
 ```
 12:     Microsoft.WindowsStore_8wekyb3d8bbwe
 13:     Microsoft.StorePurchaseApp_8wekyb3d8bbwe
 15:     Microsoft.VCLibs.140.00_8wekyb3d8bbwe
 ```
+</details>
+<details open>
+<summary>Sesudah</summary>
+
+```
+12:     #Microsoft.WindowsStore_8wekyb3d8bbwe
+13:     #Microsoft.StorePurchaseApp_8wekyb3d8bbwe
+15:     #Microsoft.VCLibs.140.00_8wekyb3d8bbwe
+```
+> Kiat: Aplikasi `Microsoft.SecHealthUI_8wekyb3d8bbwe` tetap diintegrasikan guna dapat menonaktifkan fitur-fitur keamanan lainnya. Sebab faktanya, pada proses pembentukan `Edisi Dasar` seluruh paket pendukung `Windows Security` tidak dapat dikecualikan.
+### Mulai Membentuk Edisi Dasar
+Klik kanan pada `uup_download_windows.cmd` dan pilih `Run as administrator`.
