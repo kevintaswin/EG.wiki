@@ -1,5 +1,5 @@
 ### Deskripsi
-Banyak edisi yang dapat pengguna dapatkan melalui [uupdump.net](uupdump.net). Namun, edisi tersebut haruslah dibentuk dari edisi mendasarnya. Di antaranya sebagai berikut:
+Banyak edisi yang dapat pengguna dapatkan melalui https://uupdump.net. Namun, edisi tersebut haruslah dibentuk dari edisi mendasarnya. Di antaranya sebagai berikut:
 |Edisi Dasar|Edisi Konversi|
 |-|-|
 |Home China `CoreCountrySpecific`|
@@ -12,7 +12,7 @@ Banyak edisi yang dapat pengguna dapatkan melalui [uupdump.net](uupdump.net). Na
 
 
 ### Prasyarat
-1. Kunjungi [uupdump.net](uupdump.net).
+1. Kunjungi https://uupdump.net.
 2. Pada kolom `Search for builds...` ketikkan `26100`.
 3. Jangan memilih entri `Cumulative Update for Windows 11 Version 24H2 (26100.2) amd64`. Melainkan pilihlah entri `Windows 11, version 24H2 (26100.2) amd64`.
 4. Pada bagian `Choose language`:
