@@ -77,4 +77,4 @@ Banyak edisi yang dapat pengguna dapatkan melalui [uupdump.net](uupdump.net). Na
 ```
 > Kiat: Aplikasi `Microsoft.SecHealthUI_8wekyb3d8bbwe` tetap diintegrasikan guna dapat menonaktifkan fitur-fitur keamanan lainnya. Sebab faktanya, pada proses pembentukan `Edisi Dasar` seluruh paket pendukung `Windows Security` tidak dapat dikecualikan.
 ### Mulai Membentuk Edisi Dasar
-Klik kanan pada berkas `uup_download_windows.cmd` dan pilih `Run as administrator`.
+Klik kanan pada berkas `uup_download_windows.cmd` dan pilih `Run as administrator`. Tunggu sekitar 30 menit hingga pembentukan `Edisi Dasar` selesai sepenuhnya.
