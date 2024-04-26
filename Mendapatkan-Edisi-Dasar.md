@@ -1,5 +1,5 @@
 ### Deskripsi
-Banyak edisi yang dapat pengguna dapatkan melalui https://uupdump.net. Namun, edisi tersebut haruslah dibentuk dari edisi mendasarnya. Di antaranya sebagai berikut:
+Banyak edisi yang dapat pengguna dapatkan melalui ([arsip](https://web.archive.org/web/20240426144005/https://uupdump.net/)). Namun, edisi tersebut harus dibentuk dari edisi mendasarnya. Di antaranya sebagai berikut:
 |Edisi Dasar|Edisi Dituju|
 |-|-|
 |Home China `CoreCountrySpecific`|
@@ -12,25 +12,25 @@ Banyak edisi yang dapat pengguna dapatkan melalui https://uupdump.net. Namun, ed
 
 
 ### Prasyarat
-1. Kunjungi https://uupdump.net.
-2. Pada kolom `Search for builds...` ketikkan `26100`.
-3. Jangan memilih entri `Cumulative Update for Windows 11 Version 24H2 (26100.2) amd64`. Melainkan pilihlah entri `Windows 11, version 24H2 (26100.2) amd64`.
-4. Pada bagian `Choose language`:
+1. Kunjungi ([arsip](https://web.archive.org/web/20240426144005/https://uupdump.net/)).
+2. Pada kolom `Search for builds...` ketikkan `26100` ([arsip](https://web.archive.org/web/20240426144304/https://uupdump.net/known.php?q=26100)):
+   - Jangan memilih entri `Cumulative Update for Windows 11 Version 24H2 (26100.2) amd64`. Melainkan pilih entri `Windows 11, version 24H2 (26100.2) amd64`.
+4. Pada bagian `Choose language` ([arsip](https://web.archive.org/web/20240426144725/https://uupdump.net/selectlang.php?id=f85d43a4-60e9-4607-8997-a761beb7ef77)):
 
-   - Pilihlah  `English (United States)`.
+   - Pilih  `English (United States)`.
    - Kemudian `Next`.
-5. Pada bagian `Choose edition`:
+5. Pada bagian `Choose edition` ([arsip](https://web.archive.org/web/20240426145142/https://uupdump.net/selectedition.php?id=f85d43a4-60e9-4607-8997-a761beb7ef77&pack=en-us)):
 
    - Nonaktifkan centang pada `Windows Home`.
    - Aktifkan centang pada `Windows Pro`.
    - Kemudian `Next`.
-6. Pada bagian `Select your download options`:
+6. Pada bagian `Select your download options` ([arsip](https://web.archive.org/web/20240426145537/https://uupdump.net/download.php?id=f85d43a4-60e9-4607-8997-a761beb7ef77&pack=en-us&edition=professional)):
 
-   - Pilihlah `Download and convert to ISO`.
+   - Pilih `Download and convert to ISO`.
    - Nonaktifkan centang pada `Include updates (Windows converter only)`. 
    - Aktifkan centang pada `Run component cleanup (Windows converter only)`.
    - Kemudian `Create download package`.
-7. Tunggu beberapa saat hingga unduhan selesai. Kemudian dekompresi isinya.
+7. Tunggu beberapa saat hingga berkas UUP selesai terunduh. Kemudian dekompresi isinya.
 ### Pengonfigurasian ConvertConfig.ini
 <details>
    <summary>Sebelum</summary>
