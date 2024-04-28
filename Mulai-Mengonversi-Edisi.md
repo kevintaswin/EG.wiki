@@ -24,28 +24,28 @@ Pada tahap inilah proses konversi dimulai.
    - `copy /y mount\Windows\System32\en-US\Licenses\Volume\Professional\license.rtf .`
 6. Konversi Edisi Dasar menjadi Edisi Dituju:
 
-   - `dism /logpath:logs\1.log /scratchdir:"%~dp0temp" /image:mount /apply-unattend:1.xml`
+   - `dism /logpath:logs\1.log /scratchdir:temp /image:mount /apply-unattend:1.xml`
 7. Hapus Edisi Dasar dan menggantikan basisnya dengan Edisi Dituju:
 
-   - `dism /logpath:logs\2.log /scratchdir:"%~dp0temp" /image:mount /apply-unattend:2.xml`
+   - `dism /logpath:logs\2.log /scratchdir:temp /image:mount /apply-unattend:2.xml`
 8. Terapkan paket Bahasa Inggris (Amerika Serikat).
 
-   - `dism /logpath:logs\3.log /scratchdir:"%~dp0temp" /image:mount /apply-unattend:3.xml`
+   - `dism /logpath:logs\3.log /scratchdir:temp /image:mount /apply-unattend:3.xml`
 9. Salin berkas pelayanan Edisi Dituju:
 
    - `copy mount\Windows\servicing\Editions\EnterpriseGEdition.xml mount\Windows\EnterpriseG.xml`
 10. Terapkan perubahan Edisi Dituju:
 
-    - `dism /logpath:logs\4.log /scratchdir:"%~dp0temp" /image:mount /apply-unattend:mount\Windows\EnterpriseG.xml`
+    - `dism /logpath:logs\4.log /scratchdir:temp /image:mount /apply-unattend:mount\Windows\EnterpriseG.xml`
 11. Setel kunci lisensi volume generik (GVLK) Edisi Dituju (EnterpriseG):
 
-    - `dism /logpath:logs\5.log /scratchdir:"%~dp0temp" /image:mount /set-productkey:YYVX9-NTFWV-6MDM3-9PT4T-4M68B`
+    - `dism /logpath:logs\5.log /scratchdir:temp /image:mount /set-productkey:YYVX9-NTFWV-6MDM3-9PT4T-4M68B`
 12. Pastikan Edisi Dituju sudah sesuai:
 
-    - `dism /logpath:logs\6-currentedition.log /scratchdir:"%~dp0temp" /image:mount /get-currentedition`
+    - `dism /logpath:logs\6-currentedition.log /scratchdir:temp /image:mount /get-currentedition`
 13. Periksa Edisi Dituju lainnya selain yang sudah diterapkan:
 
-    - `dism /logpath:logs\6-targetedition.log /scratchdir:"%~dp0temp" /image:mount /get-targeteditions`
+    - `dism /logpath:logs\6-targetedition.log /scratchdir:temp /image:mount /get-targeteditions`
 14. Salin berkas asosiasi bawaan OEM dari Edisi Dasar sebelumnya ke Edisi Dituju (opsional):
 
      - `copy /y OEMDefaultAssociations.xml mount\Windows\System32`
