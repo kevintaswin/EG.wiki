@@ -1,7 +1,7 @@
 ### Deskripsi
 Pada tahap inilah proses konversi dimulai.
 
-### Mulai Mengonversi Edisi
+### Mulai Mengonversi Edisi (Manual)
 1. Buka Command Prompt sebagai Administrator dan arahkan ke direktori kerja:
 
    - `cd C:\work`
@@ -149,3 +149,34 @@ Pada tahap inilah proses konversi dimulai.
     - `wimlib-imagex export install.wim all install.esd --recompress --solid`
 
       > Kiat: Gunakan `--compress:XPRESS` daripada `--solid` dikala ingin melakukan banyak pengujian.
+### Mulai Mengonversi Edisi (Otomatis)
+1. Perintah-perintah di bawah ini dapat disalin, ditempel dan langsung dijalankan dalam bentuk berkas `batch` untuk mempermudah pengonversian:
+    ```bat
+    dism /logpath:logs\mount.log /mount-wim /wimfile:install.wim /index:1 /mountdir:mount
+    reg load HKLM\MOUNTSOFT mount\Windows\System32\config\SOFTWARE
+    reg add "HKLM\MOUNTSOFT\Microsoft\Windows NT\CurrentVersion" /v EditionSubManufacturer /t REG_SZ /d "Contoso Corporation" /f
+    reg add "HKLM\MOUNTSOFT\Microsoft\Windows NT\CurrentVersion" /v EditionSubstring /t REG_SZ /d "Contoso" /f
+    reg add "HKLM\MOUNTSOFT\Microsoft\Windows NT\CurrentVersion" /v EditionSubVersion /t REG_SZ /d "24H2" /f
+    reg unload HKLM\MOUNTSOFT
+    copy /y mount\Windows\System32\OEMDefaultAssociations.xml .
+    copy /y mount\Windows\System32\OEMDefaultAssociations.dll .
+    copy /y mount\Windows\System32\en-US\Licenses\Volume\Professional\license.rtf .
+    dism /logpath:logs\1.log /scratchdir:"%~dp0temp" /image:mount /apply-unattend:1.xml
+    dism /logpath:logs\2.log /scratchdir:"%~dp0temp" /image:mount /apply-unattend:2.xml
+    dism /logpath:logs\3.log /scratchdir:"%~dp0temp" /image:mount /apply-unattend:3.xml
+    copy mount\Windows\servicing\Editions\EnterpriseGEdition.xml mount\Windows\EnterpriseG.xml
+    dism /logpath:logs\4.log /scratchdir:"%~dp0temp" /image:mount /apply-unattend:mount\Windows\EnterpriseG.xml
+    dism /logpath:logs\5.log /scratchdir:"%~dp0temp" /image:mount /set-productkey:YYVX9-NTFWV-6MDM3-9PT4T-4M68B
+    dism /logpath:logs\6-currentedition.log /scratchdir:"%~dp0temp" /image:mount /get-currentedition
+    dism /logpath:logs\6-targetedition.log /scratchdir:"%~dp0temp" /image:mount /get-targeteditions
+    copy /y OEMDefaultAssociations.xml mount\Windows\System32
+    copy /y OEMDefaultAssociations.dll mount\Windows\System32
+    copy /y license.rtf mount\Windows\System32
+    copy /y license.rtf mount\Windows\System32\en-US\Licenses
+    del mount\Windows\Professional.xml
+    del mount\Windows\System32\en-US\Licenses\_Default\EnterpriseG\placeholder.rtf
+    dism /image:mount /remove-package /packagename:Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-US~11.0.26100.1 /packagename:Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~11.0.26100.1 /packagename:Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-LanguageFeatures-OCR-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-LanguageFeatures-Speech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1 /packagename:Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1 /packagename:Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~10.0.26100.1 /packagename:Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1 /packagename:Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1 /packagename:Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1 /packagename:Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~10.0.26100.1 /packagename:Microsoft-Windows-TabletPCMath-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1 /packagename:Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1 /packagename:Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.1 /packagename:Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~en-US~10.0.26100.1 /packagename:Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.1 /packagename:Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~en-US~10.0.26100.1 /packagename:Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.1 /packagename:OpenSSH-Client-Package~31bf3856ad364e35~amd64~~10.0.26100.1
+    dism /logpath:logs\unmount.log /unmount-wim /mountdir:mount /commit
+    wimlib-imagex info install.wim 1 "Windows 10 Enterprise G" "Windows 10 Enterprise G"
+    wimlib-imagex export install.wim all install.esd --recompress --solid
+    ```
