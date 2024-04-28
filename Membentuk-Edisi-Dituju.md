@@ -94,7 +94,7 @@ Pada tahap inilah proses konversi dimulai.
 
       > Kiat: Gunakan `--compress=XPRESS` daripada `--solid` dikala ingin melakukan banyak pengujian.
 ### Membentuk Edisi Dituju (Otomatis)
-Perintah-perintah di bawah ini dapat disalin, ditempel dan langsung dijalankan dalam bentuk berkas `batch` untuk mempermudah pengonversian:
+Blok perintah-perintah di bawah ini dapat langsung disalin, ditempel dan dijalankan dalam bentuk berkas `batch` tanpa penyuntingan lebih lanjut untuk mempermudah pengonversian:
 ```bat
 dism /logpath:logs\mount.log /mount-wim /wimfile:install.wim /index:1 /mountdir:mount
 reg load HKLM\MOUNTSOFT mount\Windows\System32\config\SOFTWARE
