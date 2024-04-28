@@ -1,7 +1,7 @@
 ### Deskripsi
 Pada tahap inilah proses konversi dimulai.
 
-### Mulai Mengonversi Edisi (Manual)
+### Mengonversi Edisi Dasar (Manual)
 1. Buka Command Prompt sebagai Administrator dan arahkan ke direktori kerja:
 
    - `cd C:\work`
@@ -93,7 +93,7 @@ Pada tahap inilah proses konversi dimulai.
     - `wimlib-imagex export install.wim all install.esd --recompress --solid`
 
       > Kiat: Gunakan `--compress=XPRESS` daripada `--solid` dikala ingin melakukan banyak pengujian.
-### Mulai Mengonversi Edisi (Otomatis)
+### Mengonversi Edisi Dasar (Otomatis)
 1. Perintah-perintah di bawah ini dapat disalin, ditempel dan langsung dijalankan dalam bentuk berkas `batch` untuk mempermudah pengonversian:
     ```bat
     dism /logpath:logs\mount.log /mount-wim /wimfile:install.wim /index:1 /mountdir:mount
