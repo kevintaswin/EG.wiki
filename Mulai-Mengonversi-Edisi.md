@@ -53,7 +53,7 @@ Pada tahap inilah proses konversi dimulai.
 15. Salin berkas lisensi dari Edisi Dasar sebelumnya ke Edisi Dituju:
 
      - `copy /y license.rtf mount\Windows\System32`
-     - `copy /y license.rtf mount\Windows\System32\en-US\License`
+     - `copy /y license.rtf mount\Windows\System32\en-US\Licenses`
 16. Hapus berkas sisa dari Edisi Dasar dan lisensi contoh Edisi Dituju:
 
      - `del mount\Windows\Professional.xml`
