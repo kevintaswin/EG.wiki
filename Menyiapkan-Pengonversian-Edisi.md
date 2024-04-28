@@ -173,7 +173,7 @@ Berkas ini tidak dapat disalin ke dalam bentuk teks biasa.
    ```
    </details>
 
-### Menyiapkan Berkas-Berkas Sumber Rekonstruksi Edisi Dituju (Usang)
+### Menyiapkan Berkas-Berkas Sumber Rekonstruksi Edisi Dituju (Alternatif)
 Nomor Bentukan 25398.1: 25398 LTSC Package.7z ([arsip](https://web.archive.org/web/20240426152232/https://pixeldrain.com/api/file/KJBThrE1?download)) pada ([arsip](https://web.archive.org/web/20240426153003/https://pixeldrain.com/u/KJBThrE1)) pada ([arsip](https://web.archive.org/web/20240426153451/https://forums.mydigitallife.net/threads/windows-editions-reconstruction-project.80939/page-782)).
    <details>
       <summary>Microsoft-Windows-EnterpriseGEdition~31bf3856ad364e35~amd64~~10.0.25398.1.cat</summary>
