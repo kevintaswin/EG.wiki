@@ -7,7 +7,7 @@ Pada tahap inilah proses konversi dimulai.
    - `cd C:\work`
 2. Pasang Edisi Dasar ke C:\work\mount:
 
-   - `dism /logpath:logs\mount.log /mount-wim /wimfile:install.wim /index:1 /mountdir:mount || exit /b 1`
+   - `dism /logpath:logs\mount.log /mount-wim /wimfile:install.wim /index:1 /mountdir:mount`
 3. Tambahkan informasi pembentuk (opsional):
 
    - `reg load HKLM\MOUNTSOFT mount\Windows\System32\config\SOFTWARE`
