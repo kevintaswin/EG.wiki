@@ -83,6 +83,7 @@ Panduan ini (Terkhusus Berkas Sumber Rekonstruksi Edisi Dituju) mungkin saja ber
    > Kiat: Ubah nama berkas `enterpriseg.zip.txt` menjadi `enterpriseg.zip`.
 3. Dekompresi `enterpriseg.zip` ke `C:\work\sxs\`.
 ### Menyiapkan Berkas-Berkas Sumber Rekonstruksi Edisi Dituju (Alternatif)
+Nomor Bentukan 26100.1: `enterpriseg.zip` ([arsip](https://web.archive.org/web/20240426130324/https://vn-z.vn/attachments/enterpriseg-zip-txt.57855/)) pada ([arsip](https://web.archive.org/web/20240426130633/https://vn-z.vn/threads/windows-10-enterprises-g-non-official-project.39535/page-641))
    <details>
       <summary>Microsoft-Windows-EnterpriseGEdition~31bf3856ad364e35~amd64~~10.0.26100.1.cat</summary>
 
@@ -173,8 +174,7 @@ Berkas ini tidak dapat disalin ke dalam bentuk teks biasa.
    ```
    </details>
 
-### Menyiapkan Berkas-Berkas Sumber Rekonstruksi Edisi Dituju (Alternatif)
-Nomor Bentukan 25398.1: 25398 LTSC Package.7z ([arsip](https://web.archive.org/web/20240426152232/https://pixeldrain.com/api/file/KJBThrE1?download)) pada ([arsip](https://web.archive.org/web/20240426153003/https://pixeldrain.com/u/KJBThrE1)) pada ([arsip](https://web.archive.org/web/20240426153451/https://forums.mydigitallife.net/threads/windows-editions-reconstruction-project.80939/page-782)).
+Nomor Bentukan 25398.1: `25398 LTSC Package.7z` ([arsip](https://web.archive.org/web/20240426152232/https://pixeldrain.com/api/file/KJBThrE1?download)) pada ([arsip](https://web.archive.org/web/20240426153003/https://pixeldrain.com/u/KJBThrE1)) pada ([arsip](https://web.archive.org/web/20240426153451/https://forums.mydigitallife.net/threads/windows-editions-reconstruction-project.80939/page-782)).
    <details>
       <summary>Microsoft-Windows-EnterpriseGEdition~31bf3856ad364e35~amd64~~10.0.25398.1.cat</summary>
 
@@ -271,7 +271,7 @@ Berkas ini tidak dapat disalin ke dalam bentuk teks biasa.
    ```
    </details>
 
-Nomor Bentukan 19041.1: enterpriseg_19041_x64.7z ([arsip](https://web.archive.org/web/20231108060757/https://cdn.discordapp.com/attachments/672145521380556820/672145575335952404/enterpriseg_19041_x64.7z)):
+Nomor Bentukan 19041.1: `enterpriseg_19041_x64.7z` ([arsip](https://web.archive.org/web/20231108060757/https://cdn.discordapp.com/attachments/672145521380556820/672145575335952404/enterpriseg_19041_x64.7z)) pada ([arsip](https://web.archive.org/web/20240128222909/https://vn-z.vn/threads/windows-10-enterprises-g-non-official-project.39535))
    <details>
       <summary>Microsoft-Windows-EnterpriseGEdition~31bf3856ad364e35~amd64~~10.0.19041.1.cat</summary>
 
