@@ -148,7 +148,7 @@ Pada tahap inilah proses konversi dimulai.
 
     - `wimlib-imagex export install.wim all install.esd --recompress --solid`
 
-      > Kiat: Gunakan `--compress:XPRESS` daripada `--solid` dikala ingin melakukan banyak pengujian.
+      > Kiat: Gunakan `--compress=XPRESS` daripada `--solid` dikala ingin melakukan banyak pengujian.
 ### Mulai Mengonversi Edisi (Otomatis)
 1. Perintah-perintah di bawah ini dapat disalin, ditempel dan langsung dijalankan dalam bentuk berkas `batch` untuk mempermudah pengonversian:
     ```bat
