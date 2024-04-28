@@ -87,8 +87,8 @@ Pada tahap inilah proses konversi dimulai.
      - `dism /logpath:logs\unmount.log /unmount-wim /mountdir:mount /commit`
 19. Ubah informasi edisi pada berkas install.wim:
 
-    - `wimlib-imagex info install.wim 1 "Windows 10 Enterprise G" "Windows 10 Enterprise G"`
-20. Hapus jejak pemodifkasian edisi sekaligus kompres maksimal berkas install.wim. Guna mengurangi penggunaan penyimpanan:
+    - `wimlib-imagex info install.wim 1 "Windows 11 Enterprise G" "Windows 11 Enterprise G"`
+20. Hapus jejak pemodifkasian edisi sekaligus kompres maksimal berkas install.wim guna mengurangi penggunaan penyimpanan:
 
     - `wimlib-imagex export install.wim all install.esd --recompress --solid`
 
