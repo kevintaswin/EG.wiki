@@ -2,9 +2,6 @@
 Panduan ini (Terkhusus Berkas Sumber Rekonstruksi Edisi Dituju) mungkin saja berubah dan tidak lagi berfungsi di masa mendatang. Sesuaikan saja dengan apa yang terjadi nantinya seperti pada forum:
 - ([arsip](https://web.archive.org/web/20240310191357/https://forums.mydigitallife.net/threads/windows-editions-reconstruction-project.80939/)).
 - ([arsip](https://web.archive.org/web/20240128222909/https://vn-z.vn/threads/windows-10-enterprises-g-non-official-project.39535)).
-### Prasyarat
-- Windows 10 versi 2004 atau Windows 11.
-- Ruang penyimpanan kosong 20 GiB.
 ### Struktur Direktori, Subdirektori dan Berkas-Berkas Terkait
 1. Buat direktori kerja di `C:\work\`.
 2. Buat subdirektori-subdirektori sebagai berikut:
