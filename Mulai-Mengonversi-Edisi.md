@@ -57,7 +57,7 @@ Pada tahap inilah proses konversi dimulai.
 16. Hapus berkas sisa dari Edisi Dasar dan lisensi contoh Edisi Dituju:
 
      - `del mount\Windows\Professional.xml`
-     - `del mount\Windows\System32\en-US\License\placeholder.rtf`
+     - `del mount\Windows\System32\en-US\Licenses\_Default\EnterpriseG\placeholder.rtf`
 17. Hapus paket-paket bawaan non krusial:
 
      - `dism /image:mount /remove-package /packagename:Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.1`
