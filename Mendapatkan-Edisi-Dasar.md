@@ -11,7 +11,7 @@ Banyak edisi yang dapat pengguna dapatkan melalui ([arsip](https://web.archive.o
 |Team `PPIPro`|
 
 
-### Prasyarat
+### Mendapatkan Paket Pengunduh
 1. Kunjungi ([arsip](https://web.archive.org/web/20240426144005/https://uupdump.net/)).
 2. Pada kolom `Search for builds...` ketikkan `26100` ([arsip](https://web.archive.org/web/20240426144304/https://uupdump.net/known.php?q=26100)):
    - Jangan memilih entri `Cumulative Update for Windows 11 Version 24H2 (26100.2) amd64`. Melainkan pilih entri `Windows 11, version 24H2 (26100.2) amd64`.
