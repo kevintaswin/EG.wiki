@@ -88,7 +88,7 @@ Pada tahap inilah proses konversi dimulai.
 19. Ubah informasi edisi pada berkas install.wim:
 
     - `wimlib-imagex info install.wim 1 "Windows 10 Enterprise G" "Windows 10 Enterprise G"`
-20. Hapus jejak pemodifkasian edisi sekaligus kompres maksimal berkas install.wim. Guna menghindari penggunaan penyimpanan berlebih:
+20. Hapus jejak pemodifkasian edisi sekaligus kompres maksimal berkas install.wim. Guna mengurangi penggunaan penyimpanan:
 
     - `wimlib-imagex export install.wim all install.esd --recompress --solid`
 
