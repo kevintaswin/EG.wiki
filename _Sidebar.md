@@ -1,5 +1,5 @@
 ## Daftar Isi
-- [Home](https://github.com/KevinTaswin/EG/wiki)
+- [Beranda](https://github.com/KevinTaswin/EG/wiki)
    - [1.1](https://github.com/KevinTaswin/EG/wiki#selamat-datang) Selamat Datang!
    - [1.2](https://github.com/KevinTaswin/EG/wiki#prasyarat) Prasyarat
    - [1.3](https://github.com/KevinTaswin/EG/wiki#informasi-lebih-lanjut) Informasi Lebih Lanjut
