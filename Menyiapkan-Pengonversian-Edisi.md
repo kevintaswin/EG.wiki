@@ -18,6 +18,8 @@ Panduan ini (Terkhusus Berkas Sumber Rekonstruksi Edisi Dituju) mungkin saja ber
    - `C:\work\3.xml`
    - `C:\work\sxs\Microsoft-Windows-EnterpriseGEdition~31bf3856ad364e35~amd64~~10.0.26100.1.cat`
    - `C:\work\sxs\Microsoft-Windows-EnterpriseGEdition~31bf3856ad364e35~amd64~~10.0.26100.1.mum`
+4. Dapatkan `wimlib-1.xx.x-windows-x86_64-bin.zip` langsung dari ([arsip](https://web.archive.org/web/20240614042550/https://wimlib.net/downloads/index.html)).
+5. Dekompresi berkas `wimlib-imagex.exe` dan `libwim-15.dll` dari `wimlib-1.xx.x-windows-x86_64-bin.zip` ke direktori `C:\work`.
 ### Berkas-Berkas Kerja
 1. Buat berkas-berkas kerja pada direktori kerja sebagai berikut:
    - `1.xml` untuk mengonversi Edisi Dasar ke Edisi Dituju.
